@@ -254,12 +254,14 @@ def delete_issue(issueID):
 # Does not return anything
 ```
 ## Model Files (Database Access)
-* ` ghtorrent.py `
-* ` _init_.py `
-* ` _routes_.py `
+* Inside of: ` \augur-group7\augur\datasources\ghtorrent `
+    * ` ghtorrent.py `
+    * ` _init_.py `
+    * ` _routes_.py `
 ## Controller Files (API or other)
-* ` IntroductionPage.vue ` _added file_
-* ` router.js `
+* Inside of: ` \augur-group7\augur\frontend\app\components & \router `  
+    * ` IntroductionPage.vue ` _added file_
+    * ` router.js `
 ## Describe languages you need to use, and any gaps in skills on your team.
 ### HTML/CSS
 * Use existing formats from other augur files for same layout design
