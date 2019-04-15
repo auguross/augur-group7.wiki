@@ -195,6 +195,7 @@ ALTER TABLE `issues` ADD CONSTRAINT `fk_issues_users_1` FOREIGN KEY (`reporter_i
 ```
 
 ## Function Stubs
+Create Introduction For Newcomers:
 ```Python 
 def add_introPage(git_repo, userID):
 
@@ -202,15 +203,6 @@ def add_introPage(git_repo, userID):
 	# git_repo: A string containing the full URI to a git repo
         # userID: A string containing the ID of the user attempting to create the introduction page
 
-
-# Does not return anything
-```
-```Python 
-def delete_introPage(git_repo, userID):
-
-	# Deletes an introduction page to a specified project
-	# git_repo: A string containing the full URI to a git repo
-        # userID: A string containing the ID of the user attempting to delete the introduction page
 
 # Does not return anything
 ```
@@ -230,20 +222,30 @@ def set_description(description):
 # Returns the string generated from the users input
 ```
 ```Python
-def modify_description(description):
-
-	# modifies the introduction previously set by community manager to implement changes
-        #intro: A string containing the current introduction to be modified by the user
-
-# Returns the updated intro string
-```
-```Python
 def get_issue(issueID):
 
 	# retrieves an issue at the community manager's request to be put in the goals section of introduction page
         #issueID: The ID of the issue that the community manager wants to put into the introduction page goals section
 
 # Does not return anything
+```
+Community Managers Update Introduction and Goals (_Includes stubs from the above use case as well_):
+```Python 
+def delete_introPage(git_repo, userID):
+
+	# Deletes an introduction page to a specified project
+	# git_repo: A string containing the full URI to a git repo
+        # userID: A string containing the ID of the user attempting to delete the introduction page
+
+# Does not return anything
+```
+```Python
+def modify_description(description):
+
+	# modifies the introduction previously set by community manager to implement changes
+        #intro: A string containing the current introduction to be modified by the user
+
+# Returns the updated intro string
 ```
 ```Python
 def delete_issue(issueID):
@@ -253,6 +255,8 @@ def delete_issue(issueID):
 
 # Does not return anything
 ```
+Newcomer Visits the Introduction Page: 
+* This use case is completely on the end-user newcomer side of the interface. There aren't any functions to be implemented for this currently
 ## Model Files (Database Access)
 * Inside of: ` \augur-group7\augur\datasources\ghtorrent `
     * ` ghtorrent.py `
