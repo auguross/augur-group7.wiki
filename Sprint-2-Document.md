@@ -3,3 +3,6 @@
 # Tim Kwon
 # Eric Mitchell
 # Drew Smith
+
+## Architecture Diagram
+![Architecture Diagram](https://imgur.com/xyLTmaP)
