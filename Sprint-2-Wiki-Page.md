@@ -33,6 +33,7 @@
 ### Design Document: [Here](https://github.com/computationalmystic/augur-group7/blob/master/DesignDocument.md)
 ### Visual Design:
 ![Visual Design](https://github.com/computationalmystic/augur-group7/blob/master/augurScreenshot.png)
+Missing: (Issues from repo for newcomers)
 ## Coding
 ### Updated SQL:
 ```SQL
@@ -191,3 +192,23 @@ ALTER TABLE `users` ADD CONSTRAINT `fk_users_projects_1` FOREIGN KEY (`id`) REFE
 ALTER TABLE `issues` ADD CONSTRAINT `fk_issues_users_1` FOREIGN KEY (`reporter_id`) REFERENCES `users` (`id`);
 
 ```
+
+## Technical Issues:
+### What we did:
+* We were able to get the introduction page to be a tab on Augur
+* We were able to get form elements that we were going to use for 2 of our use cases in the component, but not fully fleshed out
+* We Successfully got metrics that pertained to our use case in the component
+### Which parts of the system in your diagram are causing problems/frustrations/pain:
+* Drew's Vagrant VM is not working at all
+* We haven't been able to get synced up to the copy of the database and implement those DB changes
+* We have yet to make the form action page in order to store the form information submitted by the community managers into the DB
+* We haven't been able to touch on the third or second use case very much due to our being stuck on the first use case -use cases are highly connected and cohesive-.
+* Importing issues from the repo and displaying them on the intro page
+### How you tried to address those problems:
+* Seeked help during office hours for help from people like Dr. Goggins, Carter, and Gabe
+* Drew is going to check out a Mac from the tech checkout to help with some of these VM problems
+### Where you feel you are stuck and what kind help you might need:
+* We are stuck trying to get the form data into a database to hold. We would probably need some help from Gabe.
+* We are also stuck trying to retrieve the issues from the repo and displaying them on the introduction page.
+### When you came to office hours to get help:
+* Drew came into office hours almost every single day for hours to try and get help for various issues.
