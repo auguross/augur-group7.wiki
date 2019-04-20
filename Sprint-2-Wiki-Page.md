@@ -29,7 +29,7 @@
 * We got rid of the requirement that only community managers are able to modify/edit the introduction page for same reason as the first use case
 ### ERD Changes
 ![ERD 2](https://github.com/computationalmystic/augur-group7/blob/master/ERD/ERD%202.png)
-* Added the descriptions table to the GHTorrent DB
+Added the descriptions table to the GHTorrent DB
 ### Design Document: [Here](https://github.com/computationalmystic/augur-group7/blob/master/DesignDocument.md)
 ### Visual Design:
 ![Visual Design](https://github.com/computationalmystic/augur-group7/blob/master/augurScreenshot.png)
