@@ -212,3 +212,4 @@ ALTER TABLE `issues` ADD CONSTRAINT `fk_issues_users_1` FOREIGN KEY (`reporter_i
 * We are also stuck trying to retrieve the issues from the repo and displaying them on the introduction page.
 ### When you came to office hours to get help:
 * Drew came into office hours almost every single day for hours to try and get help for various issues.
+## Status Update:
