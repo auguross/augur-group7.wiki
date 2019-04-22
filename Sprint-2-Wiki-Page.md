@@ -213,5 +213,6 @@ ALTER TABLE `issues` ADD CONSTRAINT `fk_issues_users_1` FOREIGN KEY (`reporter_i
 ### When you came to office hours to get help:
 * Drew came into office hours almost every single day for hours to try and get help for various issues.
 * Eric went to office hours Wednesday and Thursday to meet with the group and orient to the project, also to get vagrant local deployment functioning on the correct repository.
+* Logan came into office hours on Thursday to communicate with other group members while trying to help with our current issues.
 ## Status Update:
 At this point we have implemented an introduction tab and integrated it so that is present on any selected repository from the list on the front page. We have form elements that display when this tab is selected, and we have additional metrics displayed beneath the form that are meant to give a quick visualization of the selected project's status. Some of our members have experienced issues regarding Windows-based local deployment environments that are being resolved, and we are working to reevaluate part of our use cases regarding the input of information from the user into the frontend of Augur, and are working to find a suitable replacement for this part of the project.
