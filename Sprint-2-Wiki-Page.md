@@ -200,6 +200,7 @@ ALTER TABLE `issues` ADD CONSTRAINT `fk_issues_users_1` FOREIGN KEY (`reporter_i
 * We Successfully got metrics that pertained to our use case in the component
 ### Which parts of the system in your diagram are causing problems/frustrations/pain:
 * Drew's Vagrant VM is not working at all
+* Tim experienced issues relating to Window's interacting with the vagrant deployment environment
 * We haven't been able to get synced up to the copy of the database and implement those DB changes
 * We have yet to make the form action page in order to store the form information submitted by the community managers into the DB
 * We haven't been able to touch on the third or second use case very much due to our being stuck on the first use case -use cases are highly connected and cohesive-.
@@ -209,7 +210,7 @@ ALTER TABLE `issues` ADD CONSTRAINT `fk_issues_users_1` FOREIGN KEY (`reporter_i
 * Drew is going to check out a Mac from the tech checkout to help with some of these VM problems
 ### Where you feel you are stuck and what kind help you might need:
 * We are stuck trying to get the form data into a database to hold. We would probably need some help from Gabe. Gabe has advised that the ability to take form data from the frontend and store into the database may not be a feasible goal to accomplish in the final three weeks of class. Will have reevaluate this aspect of the project.
-* We are also stuck trying to retrieve the issues from the repo and displaying them on the introduction page.
+* We are also stuck trying to retrieve the issues from the repo and displaying them on the introduction page. Will need to understand how Python retrieves and stores JSON api data and how to parse this information to display on our Introduction tab
 ### When you came to office hours to get help:
 * Drew came into office hours almost every single day for hours to try and get help for various issues.
 * Eric went to office hours Wednesday and Thursday to meet with the group and orient to the project, also to get vagrant local deployment functioning on the correct repository.
