@@ -205,11 +205,13 @@ ALTER TABLE `issues` ADD CONSTRAINT `fk_issues_users_1` FOREIGN KEY (`reporter_i
 * We haven't been able to touch on the third or second use case very much due to our being stuck on the first use case -use cases are highly connected and cohesive-.
 * Importing issues from the repo and displaying them on the intro page
 ### How you tried to address those problems:
-* Seeked help during office hours for help from people like Dr. Goggins, Carter, and Gabe
+* Sought help during office hours for help from people like Dr. Goggins, Carter, and Gabe
 * Drew is going to check out a Mac from the tech checkout to help with some of these VM problems
 ### Where you feel you are stuck and what kind help you might need:
-* We are stuck trying to get the form data into a database to hold. We would probably need some help from Gabe.
+* We are stuck trying to get the form data into a database to hold. We would probably need some help from Gabe. Gabe has advised that the ability to take form data from the frontend and store into the database may not be a feasible goal to accomplish in the final three weeks of class. Will have reevaluate this aspect of the project.
 * We are also stuck trying to retrieve the issues from the repo and displaying them on the introduction page.
 ### When you came to office hours to get help:
 * Drew came into office hours almost every single day for hours to try and get help for various issues.
+* Eric went to office hours Wednesday and Thursday to meet with the group and orient to the project, also to get vagrant local deployment functioning on the correct repository.
 ## Status Update:
+At this point we have implemented an introduction tab and integrated it so that is present on any selected repository from the list on the front page. We have form elements that display when this tab is selected, and we have additional metrics displayed beneath the form that are meant to give a quick visualization of the selected project's status. Some of our members have experienced issues regarding Windows-based local deployment environments that are being resolved, and we are working to reevaluate part of our use cases regarding the input of information from the user into the frontend of Augur, and are working to find a suitable replacement for this part of the project.
