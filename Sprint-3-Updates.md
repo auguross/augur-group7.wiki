@@ -7,6 +7,8 @@
 ### New Files
 * Frontend/app/components/IntroductionPage.vue 
 * Frontend/app/components/charts/List.vue
+* developer-instructions.md
+* DesignDocument.md
 
 ### Updated Files
 * augur/datasources/ghtorrent/ghtorrent.py
