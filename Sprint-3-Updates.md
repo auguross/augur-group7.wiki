@@ -6,7 +6,8 @@
 
 ### New Files
 * Frontend/app/components/IntroductionPage.vue 
-* Frontend/app/components/charts/List.vue
+* Frontend/app/components/charts/LanguageList.vue
+* Frontend/app/components/charts/DescriptionList.vue
 * developer-instructions.md
 * DesignDocument.md
 
