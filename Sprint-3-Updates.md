@@ -5,9 +5,10 @@
 ## Drew Smith
 
 ### New Files
-* Frontend/app/components/IntroductionPage.vue 
-* Frontend/app/components/charts/LanguageList.vue
-* Frontend/app/components/charts/DescriptionList.vue
+* frontend/app/components/IntroductionPage.vue 
+* frontend/app/components/charts/DescriptionList.vue
+* frontend/app/components/charts/IssueList.vue
+* frontend/app/components/charts/LanguageList.vue
 * developer-instructions.md
 * DesignDocument.md
 
