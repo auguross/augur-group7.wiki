@@ -5,6 +5,7 @@
 ## Drew Smith
 
 ### New Files
+* frontend/app/components/compiledMarkdown.vue
 * frontend/app/components/IntroductionPage.vue 
 * frontend/app/components/charts/DescriptionList.vue
 * frontend/app/components/charts/IssueList.vue
