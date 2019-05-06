@@ -4,6 +4,9 @@
 ## Eric Mitchell
 ## Drew Smith
 
+## Augur URL:
+[http://ec2-52-55-115-113.compute-1.amazonaws.com:3333/](http://ec2-52-55-115-113.compute-1.amazonaws.com:3333/)
+
 ## Updated/New Files:
 ### New Files
 * frontend/app/components/compiledMarkdown.vue
