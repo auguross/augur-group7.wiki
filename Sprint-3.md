@@ -1,9 +1,10 @@
-# Sprint 3 Updated/New Files:
+# Sprint 3:
 ## Logan Jakuboski
 ## Tim Kwon
 ## Eric Mitchell
 ## Drew Smith
 
+## Updated/New Files:
 ### New Files
 * frontend/app/components/compiledMarkdown.vue
 * frontend/app/components/IntroductionPage.vue 
@@ -19,4 +20,13 @@
 * augur/frontend/app/AugurAPI.js
 * augur/frontend/app/components/Tabs.vue
 * augur/frontend/app/router/router.js
+
+## Issues:
+[Issues Here](https://github.com/computationalmystic/augur-group7/issues)
+
+## Developer Instructions:
+[Developer Instructions Here](https://github.com/computationalmystic/augur-group7/blob/master/developer-instructions.md)
+
+## README:
+[README File Here](https://github.com/computationalmystic/augur-group7/blob/master/README.md)
 
